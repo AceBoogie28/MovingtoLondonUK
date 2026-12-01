@@ -1283,3 +1283,69 @@ a:hover { color: var(--navy); }
   .n-housing-grid, .n-honest-grid { grid-template-columns: 1fr; }
 }
 .two-col > * { min-width: 0; }
+
+/* ---------- eXp co-brand lockup (eXp UK brand toolkit, horizontal with line) ----------
+   Brand mark first, then a 1px divider, then the eXp logo at the same height as the mark.
+   The space between them is half the eXp logo's width, with the divider centred in it.
+   The eXp logo file is the official mark in black; do not recolour, stretch or restyle it. */
+.site-cobrand {
+  --cobrand-h: 28px;
+  --exp-w: calc(var(--cobrand-h) * 600 / 229);
+  display: flex;
+  align-items: center;
+  flex: none;
+}
+.cobrand-divider {
+  width: 1px;
+  height: var(--cobrand-h);
+  background: var(--navy);
+  margin: 0 calc(var(--exp-w) * 0.25);
+  flex: none;
+}
+.cobrand-exp {
+  display: block;
+  height: var(--cobrand-h);
+  width: var(--exp-w);
+  flex: none;
+}
+
+/* Keep the lockup and the menu button on one line on phones */
+@media (max-width: 640px) {
+  .nav-wrap { padding: 14px 16px; gap: 12px; }
+  .site-cobrand { --cobrand-h: 22px; min-width: 0; }
+  .site-logo-link { gap: 8px; }
+  .site-logo-mark { width: 22px; height: 22px; }
+  .site-logo-word { font-size: 1.05rem; white-space: nowrap; }
+  .nav-toggle { padding: 6px 10px; flex: none; }
+}
+@media (max-width: 380px) {
+  .site-cobrand { --cobrand-h: 20px; }
+  .site-logo-mark { width: 20px; height: 20px; }
+  .site-logo-word { font-size: 0.95rem; }
+}
+
+/* With the eXp logo in the header the full menu needs about 1000px, so switch to the Menu button below that */
+@media (max-width: 1000px) {
+  .nav-toggle { display: inline-block; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 12px 24px rgba(20,33,61,0.08);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 24px 24px;
+    gap: 16px;
+  }
+  .nav-links.open { display: flex; }
+}
+@media (max-width: 340px) {
+  .site-cobrand { --cobrand-h: 16px; }
+  .site-logo-mark { width: 16px; height: 16px; }
+  .site-logo-word { font-size: 0.8rem; }
+  .nav-toggle { font-size: 0.85rem; padding: 5px 8px; }
+}
