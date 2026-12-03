@@ -1349,3 +1349,17 @@ a:hover { color: var(--navy); }
   .site-logo-word { font-size: 0.8rem; }
   .nav-toggle { font-size: 0.85rem; padding: 5px 8px; }
 }
+
+/* Who runs the site (trading name), on its own line under the copyright row */
+.footer-operator { flex-basis: 100%; }
+
+/* eXp co-brand beside the footer name: white logo on navy, same lockup rules as the header */
+.footer-cobrand {
+  --cobrand-h: 22px;
+  --exp-w: calc(var(--cobrand-h) * 600 / 228);
+  display: flex;
+  align-items: center;
+}
+.footer-cobrand .brand { white-space: nowrap; }
+.footer-cobrand .cobrand-divider { height: var(--cobrand-h); background: rgba(255,255,255,0.6); }
+.footer-cobrand .cobrand-exp { height: var(--cobrand-h); width: var(--exp-w); }
