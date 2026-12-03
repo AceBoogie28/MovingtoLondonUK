@@ -1349,3 +1349,6 @@ a:hover { color: var(--navy); }
   .site-logo-word { font-size: 0.8rem; }
   .nav-toggle { font-size: 0.85rem; padding: 5px 8px; }
 }
+
+/* Who runs the site (trading name), on its own line under the copyright row */
+.footer-operator { flex-basis: 100%; }
