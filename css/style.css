@@ -761,6 +761,15 @@ section { padding: 72px 0; }
 .n-house-card h4 { font-size: 0.95rem; margin-bottom: 6px; }
 .n-house-card p { font-size: 0.85rem; color: var(--slate); margin-bottom: 0; }
 
+/* Neighbourhood facts block */
+.n-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 18px 0 10px; }
+.n-fact { background: #fff; border: 2px solid var(--navy); border-radius: 8px; padding: 16px 16px 18px; display: flex; flex-direction: column; gap: 6px; }
+.n-fact-num { font-family: 'Fraunces', serif; font-weight: 700; font-size: clamp(1.4rem, 2.4vw, 1.9rem); line-height: 1.15; color: var(--navy); }
+.n-fact-label { font-size: 0.85rem; color: var(--slate); line-height: 1.4; }
+.n-note { font-size: 0.85rem; color: var(--slate); }
+.n-sources { margin-top: 2em; padding-top: 1em; border-top: 1px solid var(--border); }
+.n-video-cta .video-embed { margin: 0; }
+
 .n-pills { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 8px; }
 .n-pill {
   font-size: 0.85rem;
@@ -1281,6 +1290,8 @@ a:hover { color: var(--navy); }
   .page-hero { padding: 40px 0 52px; }
   .grid { gap: 28px; }
   .n-housing-grid, .n-honest-grid { grid-template-columns: 1fr; }
+  .n-facts { grid-template-columns: repeat(2, 1fr); }
+  .n-video-cta { grid-template-columns: 1fr; padding: 28px 22px; }
 }
 .two-col > * { min-width: 0; }
 
